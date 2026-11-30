@@ -27,7 +27,7 @@ function renderCountries(d){
 function renderTable(d){
  const years=d.years;
  document.querySelector('#countryTable thead').innerHTML='<tr><th>국가</th>'+years.map(y=>'<th>'+y+'</th>').join('')+'</tr>';
- document.querySelector('#countryTable tbody').innerHTML=d.countries.map(c=>'<tr><th>'+c.country+'</th>'+years.map(y=>{const o=c.observations.find(v=>v.year===y);return o?'<td title="'+o.source+' · '+o.scope+'">'+fmt(o.value)+'</td>':'<td class="missing">자료 없음</td>'}).join('')+'</tr>').join('');
+ document.querySelector('#countryTable tbody').innerHTML=d.countries.map(c=>'<tr><th>'+c.country+'</th>'+years.map(y=>{const os=c.observations.filter(v=>v.year===y);return os.length?'<td title="'+os.map(o=>o.source+' · '+o.scope).join(' | ')+'">'+os.map(o=>fmt(o.value)).join(' / ')+'</td>':'<td class="missing">자료 없음</td>'}).join('')+'</tr>').join('');
 }
 function renderSources(d){
  document.querySelector('#sourceList').innerHTML=d.sources.map(s=>'<article class="source-card"><span>'+s.category+'</span><h3>'+s.name+'</h3><p>'+s.description+'</p><a href="'+s.url+'" target="_blank" rel="noopener">원문 및 근거 보기 ↗</a></article>').join('');
