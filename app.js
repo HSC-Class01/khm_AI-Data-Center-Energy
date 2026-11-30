@@ -2,7 +2,7 @@ const DATA_URL='data/energy.json';
 const palette=['#79e0c0','#f4b96b','#8daaff','#e78cba','#b5a0ff','#e5d36e','#6dc6df','#f08d72','#a9d47d','#c4a0ff'];
 const fmt=v=>new Intl.NumberFormat('en-US',{maximumFractionDigits:3}).format(v);
 let worldChart,countryChart;
-async function init(){const r=await fetch(DATA_URL);if(!r.ok)throw new Error('데이터 파일을 불러오지 못했습니다.');const d=await r.json();render(d);}
+async function init(){if(typeof Chart==='undefined')throw new Error('차트 라이브러리(Chart.js)를 불러오지 못했습니다. 페이지를 새로고침하거나 잠시 후 다시 접속해 주세요.');const r=await fetch(DATA_URL);if(!r.ok)throw new Error('데이터 파일을 불러오지 못했습니다. (HTTP '+r.status+')');const d=await r.json();render(d);}
 function render(d){
  const w24=d.world.find(x=>x.year===2024),w25=d.world.find(x=>x.year===2025);
  document.querySelector('#worldLatest').textContent=w25?fmt(w25.value):'자료 없음';
@@ -31,4 +31,4 @@ function renderTable(d){
 function renderSources(d){
  document.querySelector('#sourceList').innerHTML=d.sources.map(s=>'<article class="source-card"><span>'+s.category+'</span><h3>'+s.name+'</h3><p>'+s.description+'</p><a href="'+s.url+'" target="_blank" rel="noopener">원문 및 근거 보기 ↗</a></article>').join('');
 }
-init().catch(e=>{console.error(e);document.querySelector('#worldLatest').textContent='오류';});
+init().catch(e=>{console.error(e);document.querySelector('#worldLatest').textContent='오류';document.querySelector('#worldChart').parentElement.innerHTML='<div class="chart-error">그래프를 표시하지 못했습니다.<br><small>'+e.message+'</small></div>';document.querySelector('#countryChart').parentElement.innerHTML='<div class="chart-error">국가별 그래프를 표시하지 못했습니다.<br><small>'+e.message+'</small></div>';});
