@@ -3,121 +3,68 @@
     "title": "Powering the AI Era",
     "period": "2017-2026",
     "updated": "2026-11-30",
-    "note": "원자료가 확인된 연도만 수록. 추정치와 전망치는 실측치와 구분."
+    "unit": "TWh",
+    "rules": [
+      "자료가 확인된 연도만 수록하며 누락 연도는 null로 둡니다.",
+      "세계 합계와 국가별 값은 서로 다른 출처·범위를 가질 수 있으므로 출처를 반드시 함께 표시합니다.",
+      "2023년 국가별 값은 대형 하이퍼스케일·코로케이션 시설 추정치이며 전체 국가 소비량이 아닙니다.",
+      "2025년 국가별 값은 BloombergNEF 데이터베이스에 등재된 시설 기반 추정치이며 비공개·미등재 시설이 빠질 수 있습니다."
+    ]
   },
-  "global": [
-    {
-      "year": 2023,
-      "value": 360,
-      "unit": "TWh",
-      "type": "estimate",
-      "source": "IEA, Key Questions on Energy and AI (2026)",
-      "url": "https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai"
-    },
-    {
-      "year": 2024,
-      "value": 416,
-      "unit": "TWh",
-      "type": "estimate",
-      "source": "IEA, Key Questions on Energy and AI (2026)",
-      "url": "https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai"
-    },
-    {
-      "year": 2025,
-      "value": 485,
-      "unit": "TWh",
-      "type": "estimate",
-      "source": "IEA, Key Questions on Energy and AI (2026)",
-      "url": "https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai"
-    },
-    {
-      "year": 2030,
-      "value": 945,
-      "unit": "TWh",
-      "type": "forecast",
-      "scenario": "Base case",
-      "source": "IEA, Key Questions on Energy and AI (2026)",
-      "url": "https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai"
-    }
+  "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "world": [
+    {"year":2020,"value":269,"unit":"TWh","type":"estimate","source":"IEA Energy and AI (2025 edition), as reproduced by Pew Research Center","url":"https://www.pewresearch.org/chart/data-centers-consume-by-far-the-most-electricity-in-the-u-s-and-china/","note":"2025년판 IEA 데이터. 이후 판본과 추정 방법·수치가 달라질 수 있음."},
+    {"year":2023,"value":360,"unit":"TWh","type":"estimate","source":"IEA Key Questions on Energy and AI (2026 edition)","url":"https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai","note":"IEA 2026판 세계 모델 추정치."},
+    {"year":2024,"value":416,"unit":"TWh","type":"estimate","source":"IEA Key Questions on Energy and AI (2026 edition)","url":"https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai","note":"IEA 2026판 세계 모델 추정치."},
+    {"year":2025,"value":485,"unit":"TWh","type":"estimate","source":"IEA Key Questions on Energy and AI (2026 edition)","url":"https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai","note":"IEA 2026판 세계 모델 추정치."}
   ],
   "countries": [
-    {
-      "country": "미국",
-      "year": 2024,
-      "value": 192,
-      "unit": "TWh",
-      "type": "estimate",
-      "note": "미국 전체 전력 소비의 4.7%",
-      "source": "Lawrence Berkeley National Laboratory, United States Data Center Energy Usage Report: 2025 Update (June 2026)",
-      "url": "https://escholarship.org/uc/item/33m6w3x0"
-    }
-  ],
-  "capacity": [],
-  "market_indicators": [
-    {
-      "name": "Hyperscale data centre count",
-      "value": 1360,
-      "unit": "facilities",
-      "period": "2025 Q4",
-      "type": "industry research estimate",
-      "source": "Synergy Research Group",
-      "url": "https://www.srgresearch.com/articles/hyperscale-operators-to-account-for-67-of-all-data-center-capacity-by-2031"
-    },
-    {
-      "name": "Hyperscale share of global data centre capacity",
-      "value": 48,
-      "unit": "%",
-      "period": "2025 Q4",
-      "type": "industry research estimate",
-      "source": "Synergy Research Group",
-      "url": "https://www.srgresearch.com/articles/hyperscale-operators-to-account-for-67-of-all-data-center-capacity-by-2031"
-    },
-    {
-      "name": "Supply across 16 largest markets",
-      "value": 16,
-      "unit": "GW",
-      "period": "2026 Q1",
-      "type": "market estimate",
-      "source": "CBRE Global Data Center Trends 2026",
-      "url": "https://www.cbre.com/insights/reports/global-data-center-trends-2026"
-    }
+    {"country":"미국","code":"USA","rank2025":1,"observations":[
+      {"year":2023,"value":82.423,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":247,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"중국","code":"CHN","rank2025":2,"observations":[
+      {"year":2023,"value":38.966,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":43,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"일본","code":"JPN","rank2025":3,"observations":[
+      {"year":2023,"value":4.241,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":15,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"영국","code":"GBR","rank2025":4,"observations":[
+      {"year":2023,"value":2.878,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":14,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"인도","code":"IND","rank2025":5,"observations":[
+      {"year":2023,"value":3.749,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":12,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"캐나다","code":"CAN","rank2025":6,"observations":[
+      {"year":2025,"value":12,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"독일","code":"DEU","rank2025":7,"observations":[
+      {"year":2023,"value":8.055,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":11,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"호주","code":"AUS","rank2025":8,"observations":[
+      {"year":2023,"value":3.932,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":11,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"아일랜드","code":"IRL","rank2025":9,"observations":[
+      {"year":2023,"value":6.394,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":10,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]},
+    {"country":"네덜란드","code":"NLD","rank2025":10,"observations":[
+      {"year":2023,"value":3.278,"type":"estimate","source":"German Environment Agency (UBA), 2025, Table 2","scope":"하이퍼스케일 및 코로케이션 시설만","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"},
+      {"year":2025,"value":9,"type":"estimate","source":"Greenpeace, The Regional Climate Divide of Data Centers (2026), based on BloombergNEF database","scope":"BloombergNEF 데이터베이스 등재 시설 기반","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf"}
+    ]}
   ],
   "sources": [
-    {
-      "category": "GLOBAL ENERGY DATA",
-      "name": "IEA — Energy and AI Observatory",
-      "url": "https://www.iea.org/data-and-statistics/data-tools/energy-and-ai-observatory",
-      "description": "세계·지역별 데이터센터 전력 소비량과 설치 용량을 추정하는 IEA 모델 및 데이터 시각화. IEA는 포괄적인 글로벌 실측 통계가 없음을 명시합니다."
-    },
-    {
-      "category": "RESEARCH LABORATORY",
-      "name": "Lawrence Berkeley National Laboratory — 2025 Update",
-      "url": "https://escholarship.org/uc/item/33m6w3x0",
-      "description": "미국 데이터센터 전력 소비량, AI 서버 출하량, 가속기 전력, 서버 이용률과 냉각·시설 효율을 분석한 2026년 6월 보고서."
-    },
-    {
-      "category": "MARKET RESEARCH",
-      "name": "Synergy Research Group",
-      "url": "https://www.srgresearch.com/articles/hyperscale-operators-to-account-for-67-of-all-data-center-capacity-by-2031",
-      "description": "글로벌 하이퍼스케일 데이터센터 수, 운영 용량, 사업자별 시장 비중과 성장 전망."
-    },
-    {
-      "category": "REAL ESTATE & INFRASTRUCTURE",
-      "name": "CBRE — Global Data Center Trends 2026",
-      "url": "https://www.cbre.com/insights/reports/global-data-center-trends-2026",
-      "description": "주요 지역의 데이터센터 공급, 공실률, AI 수요, 전력망 및 입지 제약을 다루는 시장 보고서."
-    },
-    {
-      "category": "INDUSTRY SURVEY",
-      "name": "Uptime Institute — Global Data Center Survey 2025",
-      "url": "https://uptimeinstitute.com/resources/research-and-reports/uptime-institute-global-data-center-survey-results-2025",
-      "description": "데이터센터 운영자 설문을 통해 전력 제약, 운영 비용, AI 대응, 효율과 PUE 동향을 살펴보는 조사."
-    },
-    {
-      "category": "GLOBAL OUTLOOK",
-      "name": "IEA — Energy and AI Report",
-      "url": "https://www.iea.org/reports/energy-and-ai",
-      "description": "AI와 에너지 수요의 관계, 데이터센터 전력 소비 전망, 전력 공급·에너지 안보·배출 영향을 분석한 국제에너지기구 보고서."
-    }
+    {"category":"GLOBAL TOTAL","name":"IEA — Key Questions on Energy and AI (2026)","url":"https://www.iea.org/data-and-statistics/data-product/key-questions-on-energy-and-ai","description":"세계 데이터센터 전력 소비량 및 2030 시나리오. 국가별 완전한 글로벌 통계가 아닌 IEA 모델 추정치."},
+    {"category":"COUNTRY ESTIMATES · 2023","name":"German Environment Agency (UBA) — Carbon leakage in AI-driven data center growth?","url":"https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf","description":"2023년 상위 국가별 하이퍼스케일·코로케이션 시설 전력 추정치. 소규모·기업 자체 데이터센터를 포함한 전체 국가 소비량의 약 절반 규모를 포착한다고 설명."},
+    {"category":"COUNTRY ESTIMATES · 2025","name":"Greenpeace — The Regional Climate Divide of Data Centers","url":"https://www.greenpeace.de/publikationen/Climate_Divide_Data_Centers.pdf","description":"2025년 국가별 데이터센터 전력 소비량. BloombergNEF 데이터베이스에 등재된 시설을 기준으로 하며 미등재·기밀 시설은 빠질 수 있음."},
+    {"category":"METHODOLOGY","name":"Bloomberg — AI’s Insatiable Need for Energy","url":"https://www.bloomberg.com/graphics/2024-ai-data-centers-power-grids/","description":"DC Byte 시설 용량 데이터와 BloombergNEF 전력 데이터를 사용한 국가별 산정 방식 및 가정 설명."},
+    {"category":"INTERNATIONAL COMPARISON","name":"IEA 4E — Data Centre Energy Use: Critical Review of Models and Results","url":"https://www.iea-4e.org/wp-content/uploads/2025/05/Data-Centre-Energy-Use-Critical-Review-of-Models-and-Results.pdf","description":"2023년 국가·지역별 소비 추정 범위와 모델 간 차이를 비교한 검토 보고서."},
+    {"category":"DATASET COVERAGE","name":"Eurostat — Data centres' electricity consumption","url":"https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table?lang=en","description":"유럽 국가별 공식 통계. 현재 공개 범위는 2020~2024년이며 일부 국가·연도는 비공개 또는 추정값."}
   ]
 }
