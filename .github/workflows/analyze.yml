@@ -1,26 +1,56 @@
 name: Update data center energy analysis
+
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "0 1 * * 1"
-permissions:
-  contents: write
+
+permissions: {}
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
 jobs:
-  analyze:
+  build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate analysis
+      - name: Generate analysis and stage the static site
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: gpt-4.1-mini
-        run: python scripts/analyze.py
-      - name: Commit analysis
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/analysis.json
-          git diff --cached --quiet || (git commit -m "Update data center energy analysis" && git push)
+          mkdir -p _site/data
+          cp index.html app.js style.css insights.js .nojekyll _site/
+          cp data/energy.json _site/data/
+          python scripts/analyze.py --output _site/data/analysis.json
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
