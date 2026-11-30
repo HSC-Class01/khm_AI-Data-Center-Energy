@@ -158,6 +158,14 @@
           "url": "https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/68_2025_texte_0.pdf"
         },
         {
+          "year": 2023,
+          "value": 157.4,
+          "type": "research_estimate",
+          "source": "From Gigabytes to Gigatons: China's Data Centers and Their Carbon Footprint from 2006 to 2050 (2026)",
+          "scope": "중국 데이터센터 공간명시적 인벤토리 연구; UBA의 하이퍼스케일·코로케이션 한정값과 범위가 다름",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42503749/"
+        },
+        {
           "year": 2025,
           "value": 43,
           "type": "estimate",
@@ -639,6 +647,12 @@
       "name": "UNCTAD — Digital Economy Report 2024, Chapter III",
       "url": "https://unctad.org/system/files/official-document/der2024_ch03_en.pdf",
       "description": "2017~2022년 세계 추정치의 연구별 차이와 방법론을 정리. 연도별 단일 확정값이 아닌 범위로 표시."
+    },
+    {
+      "category": "COUNTRY ESTIMATE · CHINA",
+      "name": "From Gigabytes to Gigatons — China data centre inventory, 2006–2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42503749/",
+      "description": "중국 데이터센터 전력 소비량을 공간명시적 인벤토리로 추정. 2023년 157.4TWh; 시설 범위와 방법이 다른 자료와 직접 비교하지 않음."
     }
   ],
   "world_estimates": [
