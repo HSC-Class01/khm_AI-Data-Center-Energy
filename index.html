@@ -16,10 +16,18 @@
 <article class="metric"><span>TOP COUNTRY · 2025</span><strong id="topCountry">—</strong><small>국가별 추정치 · BloombergNEF 기반 보고서</small></article>
 <article class="metric"><span>COUNTRY COVERAGE</span><strong>10</strong><small>2025년 소비 상위 국가</small></article>
 </section>
+<section class="panel" id="insights" aria-labelledby="insights-title">
+  <div class="section-head"><div><p class="eyebrow">ENERGY INSIGHTS</p><h2 id="insights-title">데이터 요약과 AI 해설</h2></div><span class="unit">TWh · SOURCE-BASED</span></div>
+  <p id="insights-status" class="muted" role="status">저장소의 최신 분석을 불러오는 중입니다.</p>
+  <ul id="insights-facts" hidden></ul>
+  <div class="method" id="insights-details" hidden><h3 id="insights-mode"></h3><p id="insights-commentary"></p></div>
+  <noscript><p>요약을 보려면 JavaScript를 켜 주세요.</p></noscript>
+</section>
 <section class="panel" id="world"><div class="section-head"><div><p class="eyebrow">01 / WORLD TOTAL</p><h2>전 세계 데이터센터 전력 소비량</h2></div><span class="unit">TWh · 2017—2026</span></div><p class="muted">2017~2026년을 표시하되, 출처에서 확인된 연도만 점으로 나타냅니다. 2026년 연간 수치는 아직 확정된 값으로 넣지 않았습니다.</p><div class="chart"><canvas id="worldChart"></canvas></div><div id="worldTable" class="year-strip"></div></section>
 <section class="panel" id="countries"><div class="section-head"><div><p class="eyebrow">02 / TOP 10 COUNTRIES</p><h2>국가별 전력 소비 비교</h2></div><span class="unit">TWh · SELECTABLE</span></div><p class="muted">범례에서 국가를 클릭해 표시 여부를 바꿀 수 있습니다. 자료가 없는 연도는 점을 만들지 않으며, 서로 다른 조사 범위의 수치를 선으로 연결하지 않습니다.</p><div class="chart country-chart"><canvas id="countryChart"></canvas></div><div class="source-key"><span><i class="dot dot-2023"></i> 2023 · UBA 대형 시설 추정치</span><span><i class="dot dot-2025"></i> 2025 · BloombergNEF 기반 추정치</span></div>
 <div class="table-wrap"><table id="countryTable"><thead></thead><tbody></tbody></table></div></section>
 <section class="panel" id="sources"><p class="eyebrow">03 / SOURCES & METHODOLOGY</p><h2>데이터 출처와 해석 기준</h2><div class="warning"><b>중요한 비교 한계</b><p>2023년 UBA 수치는 하이퍼스케일·코로케이션 시설만 집계한 분석이며, 전체 데이터센터 전력 소비량의 일부입니다. 2025년 Greenpeace 보고서는 BloombergNEF 데이터베이스에 등재된 시설을 기준으로 합니다. 두 연도의 숫자는 범위가 다르므로 직접적인 성장률 계산이나 추세선 연결에 사용하지 않습니다.</p></div><div class="source-grid" id="sourceList"></div><div class="method"><h3>데이터 처리 원칙</h3><ul><li>값이 확인되지 않은 연도는 <b>자료 없음</b>으로 표시합니다. 0으로 간주하거나 추정 보간하지 않습니다.</li><li>세계 합계는 IEA 세계 모델 추정치입니다. 국가별 자료의 합과 반드시 일치하지 않습니다.</li><li>실측, 모델 추정, 시설 데이터베이스 기반 추정, 전망을 구분합니다.</li><li>2026년 연간 실적은 확정치로 취급하지 않습니다.</li><li>데이터센터 전력 증가를 AI 하나의 영향으로 단정하지 않습니다.</li></ul></div></section>
 </main><footer><span>POWERING THE AI ERA</span><span>GLOBAL DATA CENTER ENERGY · 2017—2026</span></footer>
 <script src="app.js"></script>
+<script src="insights.js" defer></script>
 </body></html>
