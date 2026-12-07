@@ -1,0 +1,64 @@
+﻿year,geo_code,geo_name_ko,coverage,status,electricity_twh,low_twh,high_twh,yoy_twh,yoy_pct,source,source_url,note_ko
+2018,WORLD,전 세계,global_data_centres,historical_estimate,205,,,,,"Masanet 외, Science (2020)",https://datacenters.lbl.gov/sites/default/files/Masanet%5Fet%5Fal%5FScience%5F2020.full%5F.pdf,Masanet 외의 상향식 모델. 이후 IEA 수치와 추정 방법이 같지 않음.
+2019,WORLD,전 세계,global_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2020,WORLD,전 세계,global_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2021,WORLD,전 세계,global_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2022,WORLD,전 세계,global_data_centres,historical_estimate_range,,240,340,,,"IEA, Data centres & networks (2023 보존본)",https://web.archive.org/web/20231006181048/https:/www.iea.org/energy-system/buildings/data-centres-and-data-transmission-networks,과거 IEA 추정 범위. 암호화폐 채굴 제외. 후속 IEA 추정치와 동일한 시계열로 간주하지 않음.
+2023,WORLD,전 세계,global_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2024,WORLD,전 세계,global_data_centres,historical_estimate,415,,,,,"IEA, Energy and AI (2025)",https://www.iea.org/reports/energy-and-ai/executive-summary,IEA 2025년판 2024년 추정치. 2026년판은 2025년 전년 대비 약 70 TWh 증가로 설명.
+2025,WORLD,전 세계,global_data_centres,historical_estimate,485,,,70,16.87,"IEA, Key Questions on Energy and AI (2026)",https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary,IEA 2026년판 2025년 사후 추정치. IEA 발표 전년 대비 증가율 17%.
+2026,WORLD,전 세계,global_data_centres,illustrative_scenario,555,,,,,"IEA, Key Questions on Energy and AI (2026)",https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary,2025년 추정치 485와 2030년 중심 전망 950 사이에 일정 복리 성장률을 적용한 계산 예시. IEA의 2026년 발표값 및 연간 실적이 아님.
+2018,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2019,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2020,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2021,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2022,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2023,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2024,USA,미국,national_data_centres,derived_estimate,187,,,,,"IEA, Energy and AI (2025)",https://www.iea.org/reports/energy-and-ai/executive-summary,"IEA 세계 415 TWh × 미국 비중 약 45%, 정수 반올림."
+2025,USA,미국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2026,USA,미국,national_data_centres,not_available,,,,,,,,2026-11-30 기준 연간 실적 미확정. 0이 아님.
+2018,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2019,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2020,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2021,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2022,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2023,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2024,CHN,중국,national_data_centres,derived_estimate,104,,,,,"IEA, Energy and AI (2025)",https://www.iea.org/reports/energy-and-ai/executive-summary,"IEA 세계 415 TWh × 중국 비중 약 25%, 정수 반올림."
+2025,CHN,중국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2026,CHN,중국,national_data_centres,not_available,,,,,,,,2026-11-30 기준 연간 실적 미확정. 0이 아님.
+2018,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2019,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2020,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2021,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2022,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2023,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2024,DEU,독일,national_data_centres_eurostat,reported_rounded,20,,,,,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,"CBS가 Eurostat 비교에서 제시한 독일의 약 20,000 GWh. 반올림된 값."
+2025,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2026,DEU,독일,national_data_centres_eurostat,not_available,,,,,,,,2026-11-30 기준 연간 실적 미확정. 0이 아님.
+2018,IRL,아일랜드,national_metered_data_centres,metered,2.182,,,,,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2019,IRL,아일랜드,national_metered_data_centres,metered,2.490,,,0.308,14.12,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2020,IRL,아일랜드,national_metered_data_centres,metered,3.030,,,0.540,21.69,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2021,IRL,아일랜드,national_metered_data_centres,metered,4.012,,,0.982,32.41,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2022,IRL,아일랜드,national_metered_data_centres,metered,5.273,,,1.261,31.43,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2023,IRL,아일랜드,national_metered_data_centres,metered,6.339,,,1.066,20.22,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2024,IRL,아일랜드,national_metered_data_centres,metered,6.973,,,0.634,10.00,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2025,IRL,아일랜드,national_metered_data_centres,metered,7.663,,,0.690,9.90,"아일랜드 통계청(CSO), Data Centres Metered Electricity Consumption 2025",https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/,계량된 전력 소비량. CSO 표 1의 GWh를 TWh로 환산.
+2026,IRL,아일랜드,national_metered_data_centres,not_available,,,,,,,,2026-11-30 기준 연간 실적 미확정. 0이 아님.
+2018,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,2.367,,,,,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2019,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,2.747,,,0.380,16.05,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2020,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,3.183,,,0.436,15.87,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2021,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,3.730,,,0.547,17.19,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2022,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,4.306,,,0.576,15.44,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2023,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,4.489,,,0.183,4.25,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2024,NLD,네덜란드,grid_supply_to_data_centre_businesses,grid_delivered,5.060,,,0.571,12.72,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,CBS 2026년 발표의 규모별 전력 공급량(GWh) 두 항목을 합산. 원자료 반올림으로 공표 총량과 소폭 차이 가능.
+2025,NLD,네덜란드,grid_supply_to_data_centre_businesses,provisional_grid_delivered,5.664,,,0.604,11.94,"네덜란드 통계청(CBS), Data centres consume 5 percent of the Netherlands’ electricity (2026)",https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity,2025년은 잠정치. CBS 본문 총량에서 환산. 자체 시설이 있는 대학·병원 등의 사용분은 제외.
+2026,NLD,네덜란드,grid_supply_to_data_centre_businesses,not_available,,,,,,,,2026-11-30 기준 연간 실적 미확정. 0이 아님.
+2018,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2019,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2020,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2021,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2022,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2023,KOR,한국,national_data_centres,historical_estimate,5.0,,,,,"에너지경제연구원, AI 시대 데이터센터 증가의 국내 에너지 소비 시사점 (2025)",https://www.nkis.re.kr/subject_view1.do?eoSeq=0&otpId=OTP_0000000000017458&otpSeq=0,에너지경제연구원이 제11차 전력수급기본계획 수치를 준용한 2023년 추정값.
+2024,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2025,KOR,한국,national_data_centres,not_available,,,,,,,,이 데이터셋에 수록할 수치를 확인하지 못함. 0이 아님.
+2026,KOR,한국,national_data_centres,not_available,,,,,,,,2026-11-30 기준 연간 실적 미확정. 0이 아님.
